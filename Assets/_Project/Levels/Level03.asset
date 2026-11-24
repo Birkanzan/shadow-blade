@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4702edfdf7a8b8d4dbf67cefd269332b, type: 3}
+  m_Name: Level03
+  m_EditorClassIdentifier: Assembly-CSharp::ShadowBlade.Levels.LevelDefinition
+  displayName: "Tap\u0131nak Bah\xE7esi"
+  subtitle: "A\u011F\u0131r samuraylar geri tepmez; vur ve uzakla\u015F."
+  playerStart: {x: 0, y: -2}
+  blocks:
+  - left: -13
+    right: -12
+    bottom: -9
+    top: 12
+  - left: -12
+    right: 20
+    bottom: -9
+    top: -2
+  - left: 24
+    right: 46
+    bottom: -9
+    top: -2
+  - left: 32
+    right: 33
+    bottom: -9
+    top: -0.2
+  - left: 48
+    right: 52
+    bottom: -0.5
+    top: 0
+  - left: 55
+    right: 80
+    bottom: -9
+    top: -2
+  - left: 62
+    right: 65
+    bottom: -0.7
+    top: -0.2
+  - left: 66
+    right: 72
+    bottom: 0.9
+    top: 1.4
+  - left: 84
+    right: 106
+    bottom: -9
+    top: -2
+  - left: 106
+    right: 107
+    bottom: -9
+    top: 12
+  checkpoints:
+  - {x: 25, y: -2}
+  - {x: 56, y: -2}
+  - {x: 85, y: -2}
+  goal: {x: 103, y: -2}
+  enemies:
+  - kind: 0
+    position: {x: 12, y: -2}
+    patrolDistance: 3
+  - kind: 0
+    position: {x: 28, y: -2}
+    patrolDistance: 2
+  - kind: 2
+    position: {x: 40, y: -2}
+    patrolDistance: 3
+  - kind: 0
+    position: {x: 60, y: -2}
+    patrolDistance: 2
+  - kind: 1
+    position: {x: 69, y: 1.4}
+    patrolDistance: 1.5
+  - kind: 2
+    position: {x: 76, y: -2}
+    patrolDistance: 2
+  - kind: 0
+    position: {x: 90, y: -2}
+    patrolDistance: 3
+  - kind: 2
+    position: {x: 98, y: -2}
+    patrolDistance: 3
+  boss: 0
+  bossSpawn: {x: 0, y: 0}
+  arenaRange: {x: 0, y: 0}
+  background: {fileID: 21300000, guid: 80266c00bc9085043ad0efa0e4c8f7ea, type: 3}
+  backgroundTint: {r: 1, g: 1, b: 1, a: 1}
+  hillsTint: {r: 1, g: 1, b: 1, a: 1}
+  groundColor: {r: 0.04, g: 0.02, b: 0.05, a: 1}
+  skyColor: {r: 0.95, g: 0.75, b: 0.65, a: 1}
+  music: {fileID: 8300000, guid: 251fd57207b62c64ab9203675df26a01, type: 3}
+  enemyHealthMultiplier: 1
+  enemySpeedMultiplier: 1
+  enemyCooldownMultiplier: 1

@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4702edfdf7a8b8d4dbf67cefd269332b, type: 3}
+  m_Name: Level04
+  m_EditorClassIdentifier: Assembly-CSharp::ShadowBlade.Levels.LevelDefinition
+  displayName: Dev Samuray
+  subtitle: "\u015Eok dalgalar\u0131n\u0131n \xFCst\xFCnden atla, h\xFCcumdan sonra
+    vur."
+  playerStart: {x: 4, y: -2}
+  blocks:
+  - left: -3
+    right: 0
+    bottom: -9
+    top: 14
+  - left: 0
+    right: 30
+    bottom: -9
+    top: -2
+  - left: 30
+    right: 33
+    bottom: -9
+    top: 14
+  checkpoints: []
+  goal: {x: 0, y: 0}
+  enemies: []
+  boss: 1
+  bossSpawn: {x: 24, y: -2}
+  arenaRange: {x: 0, y: 30}
+  background: {fileID: 21300000, guid: 23dd345910f0f4f4193ac64b7b224ac0, type: 3}
+  backgroundTint: {r: 0.8, g: 0.62, b: 0.66, a: 1}
+  hillsTint: {r: 0.6, g: 0.3, b: 0.4, a: 1}
+  groundColor: {r: 0.04, g: 0.02, b: 0.05, a: 1}
+  skyColor: {r: 0.45, g: 0.15, b: 0.2, a: 1}
+  music: {fileID: 8300000, guid: 4c44088e9f6a28c499214f1b4ddf35f8, type: 3}
+  enemyHealthMultiplier: 1
+  enemySpeedMultiplier: 1
+  enemyCooldownMultiplier: 1
